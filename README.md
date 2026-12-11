@@ -59,3 +59,7 @@ Ao clicar no primeiro botão, abriu-se um formulário na própria página com **
 ### O argumento de baixa concorrência
 
 A página compara cerca de 130 mil **anúncios** no Japão com 6,6 milhões de **pessoas ou negócios** no Brasil. A diferença de unidade impede usar esses números para comparar a quantidade de concorrentes. O [relatório exibido no vídeo](https://www.youtube.com/watch?v=5q5Yjokj3Pw&t=340s) também tem um recorte específico de temas sociais, eleições e política. Para quem pretende adaptar a oferta, uma demonstração verificável seria mostrar a loja entregue e percorrer as etapas que ainda cabem ao cliente.
+
+### Segunda página de resgate
+
+A [segunda página](https://kikuti.ogaijinmilionario.com/obrigado-whats-2) anuncia acesso gratuito ao Método Primeiras Vendas e a uma loja completa com produtos selecionados. O botão principal encaminha à comunidade. Quem já possui conta encontra um [link de login](https://comunidade.ogaijinmilionario.com/home). O player Panda Video indica duração de 2min51s. A descrição documenta o texto público ao redor do player. A fala do vídeo permanece sem transcrição.
