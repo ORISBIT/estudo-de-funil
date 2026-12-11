@@ -21,6 +21,8 @@ Aos 5:40, a tela identifica o escopo do relatório como anúncios sobre temas so
 
 ## Instagram e WhatsApp
 
-O Reel dura aproximadamente 48 segundos. A legenda pública convida a comentar “LOJA” para cadastrar-se em um aulão gratuito. Em um quadro próximo ao final, a palavra também aparece na tela. Essas observações vieram da reprodução no Chrome. A transcrição integral e a análise automática de cortes seguem pendentes. [Reel original](https://www.instagram.com/reels/DKbc3L6TEvQ/)
+O Reel dura aproximadamente 48 segundos. A legenda pública convida a comentar “LOJA” para cadastrar-se em um aulão gratuito. Em um quadro próximo ao final, a palavra também aparece na tela. Essas observações vieram da reprodução no Chrome. O teste posterior com analyse_reel acessou o endereço público de forma anônima, transcreveu a fala em português e devolveu quatro quadros. O detector estimou cortes aos 13,90 e 39,93 segundos. Há mudanças de cena adicionais dentro dos segmentos classificados pelo algoritmo.
+
+O humor apresenta situações de brasileiros trabalhando no Japão. Aos 33,42 s aparece o personagem que reclama da fábrica. Entre 42 e 47 s, outro personagem diz que vai comentar a palavra-chave e participar da aula gratuita. Aos 43,91 s a instrução também aparece escrita. O espectador vê um personagem executar verbalmente a mesma ação que a legenda pede. A transcrição automática contém erros em nomes e expressões. [Reel original](https://www.instagram.com/reels/DKbc3L6TEvQ/)
 
 Na jornada relatada pelo participante, a mensagem recebida no WhatsApp associa uma loja em japonês a um método para realizar as primeiras vendas e encaminha para um vídeo explicativo. É preciso verificar o destino do link do YouTube, a transição entre Instagram e WhatsApp e as condições de resgate para determinar onde os caminhos convergem.
