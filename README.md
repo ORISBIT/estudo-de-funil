@@ -63,3 +63,11 @@ A página compara cerca de 130 mil **anúncios** no Japão com 6,6 milhões de *
 ### Segunda página de resgate
 
 A [segunda página](https://kikuti.ogaijinmilionario.com/obrigado-whats-2) anuncia acesso gratuito ao Método Primeiras Vendas e a uma loja completa com produtos selecionados. O botão principal encaminha à comunidade. Quem já possui conta encontra um [link de login](https://comunidade.ogaijinmilionario.com/home). O player Panda Video indica duração de 2min51s. A descrição documenta o texto público ao redor do player. A fala do vídeo permanece sem transcrição.
+
+## Do resgate à primeira tarefa na comunidade
+
+Após a adesão à Shopify relatada pelo participante, o contato no WhatsApp confirmou a ativação do plano e enviou a segunda página de resgate. A mensagem orienta o participante a acessar o Método Primeiras Vendas e concluir o resgate da loja na primeira aula. [Segunda página de resgate](https://kikuti.ogaijinmilionario.com/obrigado-whats-2)
+
+A comunidade O Gaijin Milionário usa a Circle no cadastro de membros. O e-mail de verificação identifica a Circle no rodapé. Após o cadastro, a tela de boas-vindas convida o membro a acessar o Método Primeiras Vendas. Na captura, o curso exibe 6 seções, 37 aulas e 5 h 47 min.
+
+**A primeira tarefa do checklist da comunidade é baixar o aplicativo no celular.** O checklist exibe “0 de 1 concluído” e a instrução “Baixe o aplicativo da Comunidade no seu celular!”. No iPhone, o destino apresentado é a ficha do **Circle Communities** na App Store, com o botão **Obter**. A captura registra a chegada à loja de aplicativos. A instalação e o primeiro acesso pelo app ainda aguardam confirmação.
