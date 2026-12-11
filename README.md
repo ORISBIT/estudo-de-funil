@@ -26,3 +26,20 @@ O Reel dura aproximadamente 48 segundos. A legenda pública convida a comentar �
 O humor apresenta situações de brasileiros trabalhando no Japão. Aos 33,42 s aparece o personagem que reclama da fábrica. Entre 42 e 47 s, outro personagem diz que vai comentar a palavra-chave e participar da aula gratuita. Aos 43,91 s a instrução também aparece escrita. O espectador vê um personagem executar verbalmente a mesma ação que a legenda pede. A transcrição automática contém erros em nomes e expressões. [Reel original](https://www.instagram.com/reels/DKbc3L6TEvQ/)
 
 Na jornada relatada pelo participante, a mensagem recebida no WhatsApp associa uma loja em japonês a um método para realizar as primeiras vendas e encaminha para um vídeo explicativo. É preciso verificar o destino do link do YouTube, a transição entre Instagram e WhatsApp e as condições de resgate para determinar onde os caminhos convergem.
+
+## Página de inscrição e ferramentas
+
+Em 11 de dezembro de 2026, a página da bio convidava o visitante a reservar uma vaga no evento online gratuito **A Última Onda**. A chamada destacava os primeiros R$ 10 mil em faturamento e se dirigia a iniciantes que não falam japonês. O valor expressa a promessa comercial da campanha. O botão de inscrição aparecia quatro vezes, dando ao visitante a oportunidade de se cadastrar antes ou depois de ler sobre o evento e o apresentador. [Página da bio](https://lp.ogaijinmilionario.com/bio)
+
+Ao clicar no primeiro botão, abriu-se um formulário na própria página com **nome, e-mail e telefone**. O seletor de código do país apareceu com **+55**. A verificação terminou antes do envio. O destino após o cadastro e a ligação desse formulário com a conversa de WhatsApp relatada pelo participante seguem em aberto.
+
+| Ferramenta | Evidência observada | O que ela permite concluir |
+|---|---|---|
+| Meta Pixel | A página inclui uma referência a `facebook.com/tr` com o evento `PageView`. | Há configuração para registrar visualizações. O disparo efetivo e um possível evento de cadastro ainda precisam de verificação. |
+| Google Tag Manager | Um iframe aponta para `tracklabs.dropjapao.com/ns.html` com identificador de contêiner `GTM-`. | Há uma referência ao contêiner em um subdomínio personalizado. As tags ativas e o operador da infraestrutura permanecem desconhecidos. |
+| WhatsApp | A página promete suporte por WhatsApp. O participante recebeu por esse canal uma mensagem sobre a loja e o método. | O canal participa da jornada. O gatilho da mensagem e a ferramenta de automação ainda precisam de confirmação. |
+| Circle | O participante apontou a plataforma como possível área de membros. O link disponível leva à página comercial da própria Circle. | A plataforma oferece comunidades e cursos. Para atribuir seu uso ao Kikuti, falta uma página da comunidade ou outra evidência pública que vincule os dois. [Plataforma Circle](https://circle.so/platform) |
+
+### O argumento de baixa concorrência
+
+A página compara cerca de 130 mil **anúncios** no Japão com 6,6 milhões de **pessoas ou negócios** no Brasil. A diferença de unidade impede usar esses números para comparar a quantidade de concorrentes. O [relatório exibido no vídeo](https://www.youtube.com/watch?v=5q5Yjokj3Pw&t=340s) também tem um recorte específico de temas sociais, eleições e política. Para quem pretende adaptar a oferta, uma demonstração verificável seria mostrar a loja entregue e percorrer as etapas que ainda cabem ao cliente.
