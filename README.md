@@ -25,7 +25,23 @@ O Reel dura aproximadamente 48 segundos. A legenda pública convida a comentar �
 
 O humor apresenta situações de brasileiros trabalhando no Japão. Aos 33,42 s aparece o personagem que reclama da fábrica. Entre 42 e 47 s, outro personagem diz que vai comentar a palavra-chave e participar da aula gratuita. Aos 43,91 s a instrução também aparece escrita. O espectador vê um personagem executar verbalmente a mesma ação que a legenda pede. A transcrição automática contém erros em nomes e expressões. [Reel original](https://www.instagram.com/reels/DKbc3L6TEvQ/)
 
-Na jornada relatada pelo participante, a mensagem recebida no WhatsApp associa uma loja em japonês a um método para realizar as primeiras vendas e encaminha para um vídeo explicativo. É preciso verificar o destino do link do YouTube, a transição entre Instagram e WhatsApp e as condições de resgate para determinar onde os caminhos convergem.
+### Conversa de WhatsApp e link de resgate
+
+Em 21/09/2026, a conversa registrada pelo participante teve três mensagens. Horários conforme a captura, com o conteúdo resumido.
+
+| Horário | Quem escreveu | Mensagem e ação proposta |
+|---|---|---|
+| 07:53 | Participante | Pede para receber a loja. |
+| 07:55 | Empresa | Oferece uma loja em japonês e acesso ao Método Primeiras Vendas. Estima menos de dez minutos para o resgate, indica um vídeo explicativo e disponibiliza ajuda pelo WhatsApp. |
+| 08:11 | Empresa | Pergunta se o participante conseguiu avançar e oferece ajuda novamente. |
+
+A resposta veio dois minutos após o pedido. O lembrete chegou 16 minutos depois da resposta. A conversa registra a cadência, mas deixa em aberto se houve automação, se o participante clicou ou se concluiu o resgate.
+
+Em 11/12/2026, a [página enviada pelo WhatsApp](https://kikuti.ogaijinmilionario.com/obrigado-whats) abriu com um player incorporado da Panda Video e instruções para criar uma conta Shopify, selecionar o plano Basic, inserir dados de pagamento e voltar para receber o **modelo de loja**. A página anunciava três dias de teste e os três primeiros meses por “$1”. O texto não esclarecia a moeda, a periodicidade desse valor ou o preço posterior. Essas condições foram observadas na página da campanha e não verificadas em um checkout da Shopify.
+
+O botão **Acessar Shopify** levava primeiro a um [formulário em ogm-web.prostore.ai](https://ogm-web.prostore.ai/lp/flow-1), que solicitava nome, e-mail e telefone. A página de origem instruía clicar nesse botão antes de continuar. A observação terminou no formulário, sem enviar dados ou ativar um plano. A entrega do modelo, o acesso ao método e a eventual relação com a Circle permanecem sem confirmação.
+
+No funil, a promessa de uma loja pronta passa a ter uma condição operacional explícita: o visitante é orientado a ativar um plano de plataforma. O custo anunciado se refere à plataforma. A página inspecionada não esclarece se existe cobrança separada pelo modelo. Também permanece em aberto qual etapa levou o participante do Instagram ao WhatsApp.
 
 ## Página de inscrição e ferramentas
 
