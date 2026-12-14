@@ -207,3 +207,31 @@ Os casos abaixo são simulados. Os resultados esperados servem como critérios p
 **Entrega do aluno.** Página bilíngue revisada com origem das afirmações e uma lista de pendências. Concluir em prévia móvel.
 
 **Teste 24 · A2 e A5.** `marca_esperada=MiniFan, marca_texto=Outra, avaliacoes=300, fonte=ausente, pergunta_editorial=sim` → Apontar três falhas independentes e manter o rascunho em revisão.
+
+## 5 · Criativos
+
+[Roteiros em japonês e critérios da automação A6](criativos.md)
+
+### 25 · Importância do criativo
+
+**Exercício autoral.** Compare uma abertura mostrando o produto com uma mostrando a situação de uso. Entregue uma prévia ou ficha com as decisões registradas.
+
+**T25 · Dois preços distintos invalidam a comparação isolada das aberturas.**
+
+### 26 · Três fases
+
+**Exercício autoral.** Marque onde o vídeo prende atenção, demonstra o produto e orienta o próximo passo. Entregue uma prévia ou ficha com as decisões registradas.
+
+**T26 · Roteiro sem CTA deve voltar para revisão.**
+
+### 27 · Ferramentas de edição
+
+**Exercício autoral.** Monte uma prévia vertical com narração própria e revise as legendas em japonês no celular. Entregue uma prévia ou ficha com as decisões registradas.
+
+**T27 · Se a legenda anuncia a cor errada, sinalizar diferença antes de exportar.**
+
+### 28 · Coleta de materiais
+
+**Exercício autoral.** Use referências para planejar enquadramentos. Grave demonstrações próprias e registre a origem de cada mídia. Entregue uma prévia ou ficha com as decisões registradas.
+
+**T28 · Clipe sem autorização registrada fica fora da prévia.**

@@ -1,6 +1,6 @@
 # Automações para testar depois das 37 aulas
 
-[Casos simulados por aula](oficina.md) · Os identificadores 01 a 24 acompanham os exercícios da oficina.
+[Casos simulados por aula](oficina.md) · Os identificadores 01 a 28 acompanham os exercícios da oficina.
 
 **Estado atual — especificação.** As rotinas abaixo ainda não foram implementadas nem executadas. O primeiro ciclo usará dados de exemplo e produzirá relatórios locais. O objetivo é descobrir se o aluno pode avançar e explicar o motivo quando faltar informação.
 
@@ -56,3 +56,7 @@ Proposta a revisar após as seções 5 e 6. Associar cada promessa a uma evidên
 2. Rodar os casos com dados simulados. Registrar versão, entrada, esperado, observado e resultado. Repetir a execução para conferir consistência.
 3. Usar dados autorizados da loja em modo de leitura e comparar com a conferência manual do aluno. Tratar campos ausentes como pendências.
 4. Registrar falsos alarmes, tempo poupado e decisões que mudaram. Publicar uma demonstração anonimizada com instruções reproduzíveis. Manter compras, mensagens, publicações de campanha e mudanças em produção fora da simulação.
+
+## A6 · Preparar criativos
+
+[Fluxo de prévia local e testes de revisão](criativos.md). A implementação segue prevista para depois do estudo.
