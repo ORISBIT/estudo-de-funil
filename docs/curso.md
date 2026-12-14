@@ -1,6 +1,6 @@
 # Da promessa de uma loja pronta ao primeiro pedido
 
-[Abrir os 19 roteiros de exercício e critérios de teste](oficina.md)
+[Abrir os 24 roteiros de exercício e critérios de teste](oficina.md)
 
 O objetivo do nosso curso é que o aluno consiga demonstrar o que sua loja entrega, quanto custa atender uma venda e como resolver uma devolução. A proposta é acompanhar um único produto ao longo do curso, com exercícios próprios, em português e com exemplos de compra em japonês.
 
@@ -18,6 +18,7 @@ Os números identificam as aulas estudadas. Cada exercício aponta para uma [aut
 | 12–15 | Anúncios, AliExpress, Temu e TikTok dão pistas sobre produtos e linguagem local. | Buscar um problema em japonês e comparar três ofertas equivalentes. A3 | Entregar uma ficha com fontes, datas, preço entregue e uma hipótese que possa ser refutada. |
 | 16–17 | A queda de cliques pode afetar um anúncio antes do produto. A pesquisa passa de fontes gratuitas para Gringa Tools e AdSparo. | Comparar duas aberturas com oferta fixa e medir tempo de pesquisa. A3 | Explicar se o ganho de tempo justifica a assinatura e o que falta medir. |
 | 18–19 | A integração com SourcinBox importa variantes. A planilha introduz uma reserva para despesas. | Cotar uma variante com envio ao Japão e calcular o limite de aquisição. A4 | Justificar testar, renegociar ou descartar o produto. |
+| 20–24 | A redação passa por análise, tradução e montagem. Uma afirmação pode perder a fonte. | [Revisar uma página em japonês](pagina-de-vendas.md). A2, A3 e A5 | Apontar a origem de cada promessa e separar hipóteses de depoimentos. |
 
 ## Caso prático que atravessa o curso
 
@@ -29,7 +30,6 @@ Na nossa aula, o aluno começa com um carrinho vazio. Ele acompanha o mesmo SKU 
 
 | Estudo pendente | Entrega planejada para o curso próprio | Critério |
 |---|---|---|
-| 20–24 · Página de vendas | Página em japonês com explicação em português | Cada promessa tem uma evidência ou fica pendente. |
 | 25–28 · Criativos | Duas demonstrações originais do mesmo produto | Alterar uma variável por vez e registrar a hipótese. |
 | 29–37 · Anúncios | Relatório de campanha simulada | Justificar a decisão com pedidos, custos e margem. |
 

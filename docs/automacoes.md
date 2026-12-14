@@ -1,6 +1,6 @@
 # Automações para testar depois das 37 aulas
 
-[Casos simulados por aula](oficina.md) · Os identificadores 01 a 19 acompanham os exercícios da oficina.
+[Casos simulados por aula](oficina.md) · Os identificadores 01 a 24 acompanham os exercícios da oficina.
 
 **Estado atual — especificação.** As rotinas abaixo ainda não foram implementadas nem executadas. O primeiro ciclo usará dados de exemplo e produzirá relatórios locais. O objetivo é descobrir se o aluno pode avançar e explicar o motivo quando faltar informação.
 
@@ -42,7 +42,11 @@ Os percentuais são hipóteses didáticas. A cotação do produto real continua 
 
 ## A5 · Ligar página, criativo e campanha
 
-Proposta a revisar após as seções 4 a 6. Associar cada promessa a uma evidência, uma versão da página e um anúncio. Importar impressões, cliques, carrinhos, pedidos e gasto por versão. Comparar o CPA com A4.
+Antes de comparar campanhas, ler a ficha do SKU, o texto original e a versão japonesa. Normalizar moeda e números, comparar marca, variante e preço e listar afirmações sem fonte, prazos vencidos e comentários editoriais. Preservar o trecho e o campo de referência em cada alerta. Na dúvida, encaminhar para revisão humana. Nenhuma rotina publica a página.
+
+[Exemplo de entrada e revisão](pagina-de-vendas.md) · Testes 20 a 24 na oficina.
+
+Proposta a revisar após as seções 5 e 6. Associar cada promessa a uma evidência, uma versão da página e um anúncio. Importar impressões, cliques, carrinhos, pedidos e gasto por versão. Comparar o CPA com A4.
 
 **Teste.** Com gasto positivo e zero pedidos, indicar ausência de vendas e CPA indefinido. Se os cliques aumentarem sem aumento de carrinhos, sinalizar a página para revisão. Não alterar orçamento automaticamente.
 

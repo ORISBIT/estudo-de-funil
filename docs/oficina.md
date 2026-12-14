@@ -163,3 +163,47 @@ Os casos abaixo são simulados. Os resultados esperados servem como critérios p
 **Entrega do aluno.** Ficha de preço com CPA alvo, limite de equilíbrio e decisão justificada.
 
 **Teste 19 · A4.** `venda=5890 JPY, custo=2623 JPY, despesas=5%, margem=25%` → Calcular CPA alvo de ¥1.500 e equilíbrio simplificado de ¥2.972,50.
+
+## 4 · Página de vendas
+
+[Exemplo bilíngue e critérios de correção](pagina-de-vendas.md)
+
+### 20 · Escrever para uma decisão
+
+**Demonstração e exercício.** Mostre uma foto do ventilador e peça ao aluno que descreva uma cena de uso. Troque “o melhor do Japão” por uma frase que o comprador consiga conferir e um botão que descreva a próxima ação.
+
+**Entrega do aluno.** Título, evidência e botão. Outra pessoa deve conseguir prever o que acontecerá ao tocar nele.
+
+**Teste 20 · A5.** `alegacao=mais_vendido_no_Japao, fonte=ausente` → Sinalizar a comparação sem prova e pedir uma versão factual.
+
+### 21 · Auditar o prazo anunciado
+
+**Demonstração e exercício.** Compare a página e o carrinho às 23h59 e às 00h01 no Japão. Use uma promoção fictícia e registre a data completa e o fuso.
+
+**Entrega do aluno.** Antes e depois da virada, com texto, tarifa, estoque e origem de eventuais avaliações.
+
+**Teste 21 · A2 e A5.** `fim=2026-12-14T00:00+09:00, agora=2026-12-14T00:01+09:00, banner=ativo` → Apontar promoção vencida e solicitar revisão do banner.
+
+### 22 · Validar uma hipótese de uso
+
+**Demonstração e exercício.** Compare espera no ponto de ônibus e trabalho à mesa. Escreva uma pergunta neutra para cada contexto e identifique qual observação mudaria sua escolha.
+
+**Entrega do aluno.** Ficha separando hipótese, evidência anônima e decisão. Sem dados, marcar a hipótese como aberta.
+
+**Teste 22 · A3 e A5.** `origem=persona_sintetica, destino=avaliacoes` → Recusar o uso como depoimento e manter o texto como hipótese interna.
+
+### 23 · Adaptar a abertura à pergunta
+
+**Demonstração e exercício.** Escreva uma abertura para quem sente calor e outra para quem já procura o MiniFan verde. Mantenha SKU, preço e condições constantes. Compare adições ao carrinho por visita.
+
+**Entrega do aluno.** Duas versões identificadas e uma tabela com o que mudou. Sem visitas, deixar a taxa indefinida.
+
+**Teste 23 · A5.** `versao_A=5890 JPY, versao_B=5490 JPY, variavel=titulo` → Invalidar a comparação isolada de títulos porque o preço também mudou.
+
+### 24 · Revisar a tradução antes da publicação
+
+**Demonstração e exercício.** Entregue à IA uma ficha validada. Compare português e japonês campo a campo. Verifique se títulos, texto e imagens usam a mesma marca e se há comentários editoriais misturados à oferta.
+
+**Entrega do aluno.** Página bilíngue revisada com origem das afirmações e uma lista de pendências. Concluir em prévia móvel.
+
+**Teste 24 · A2 e A5.** `marca_esperada=MiniFan, marca_texto=Outra, avaliacoes=300, fonte=ausente, pergunta_editorial=sim` → Apontar três falhas independentes e manter o rascunho em revisão.
