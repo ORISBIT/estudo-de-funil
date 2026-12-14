@@ -10,6 +10,7 @@ Queremos criar um curso próprio de comércio eletrônico para brasileiros no Ja
 
 1. [Do estudo ao curso próprio](docs/curso.md) reúne as evidências, as melhorias propostas e os exercícios das primeiras três seções.
 2. [Plano de automações](docs/automacoes.md) define entradas, regras, testes e condições para aplicar o aprendizado ao final do curso.
+3. [Oficina com 19 exercícios e casos de teste](docs/oficina.md) transforma as aulas revisadas em atividades para a nossa versão do curso.
 
 Os textos públicos são autorais. Vídeos, transcrições, capturas, contatos e credenciais ficam fora do Git.
 

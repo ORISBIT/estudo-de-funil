@@ -1,5 +1,7 @@
 # Automações para testar depois das 37 aulas
 
+[Casos simulados por aula](oficina.md) · Os identificadores 01 a 19 acompanham os exercícios da oficina.
+
 **Estado atual — especificação.** As rotinas abaixo ainda não foram implementadas nem executadas. O primeiro ciclo usará dados de exemplo e produzirá relatórios locais. O objetivo é descobrir se o aluno pode avançar e explicar o motivo quando faltar informação.
 
 ## A1 · Conferir a entrega da loja

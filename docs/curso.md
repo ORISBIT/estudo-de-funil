@@ -1,5 +1,7 @@
 # Da promessa de uma loja pronta ao primeiro pedido
 
+[Abrir os 19 roteiros de exercício e critérios de teste](oficina.md)
+
 O objetivo do nosso curso é que o aluno consiga demonstrar o que sua loja entrega, quanto custa atender uma venda e como resolver uma devolução. A proposta é acompanhar um único produto ao longo do curso, com exercícios próprios, em português e com exemplos de compra em japonês.
 
 ## O que aprendemos e como vamos ensinar
