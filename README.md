@@ -2,6 +2,17 @@
 
 Estudo de caso de uma oferta de dropshipping para o mercado japonês. A análise acompanha as chamadas para ação no Instagram, no YouTube e no WhatsApp.
 
+## O que estamos construindo
+
+Queremos criar um curso próprio de comércio eletrônico para brasileiros no Japão e testar automações que ajudem o aluno a operar uma loja. O estudo acompanha a distância entre receber uma vitrine e conseguir atender um pedido.
+
+**19 de 37 aulas analisadas.** Esse número mede a revisão do estudo. As automações estão em planejamento.
+
+1. [Do estudo ao curso próprio](docs/curso.md) reúne as evidências, as melhorias propostas e os exercícios das primeiras três seções.
+2. [Plano de automações](docs/automacoes.md) define entradas, regras, testes e condições para aplicar o aprendizado ao final do curso.
+
+Os textos públicos são autorais. Vídeos, transcrições, capturas, contatos e credenciais ficam fora do Git.
+
 ## YouTube · Dropshipping no Japão?
 
 O arquivo de 6min43s foi transcrito localmente em português com Whisper. Quadros extraídos com FFmpeg permitiram conferir o relatório mostrado pelo apresentador. Os tempos são aproximados. [Vídeo original](https://www.youtube.com/watch?v=5q5Yjokj3Pw)
@@ -39,7 +50,7 @@ A resposta veio dois minutos após o pedido. O lembrete chegou 16 minutos depois
 
 Em 11/12/2026, a [página enviada pelo WhatsApp](https://kikuti.ogaijinmilionario.com/obrigado-whats) abriu com um player incorporado da Panda Video e instruções para criar uma conta Shopify, selecionar o plano Basic, inserir dados de pagamento e voltar para receber o **modelo de loja**. A página anunciava três dias de teste e os três primeiros meses por “$1”. O texto não esclarecia a moeda, a periodicidade desse valor ou o preço posterior. Essas condições foram observadas na página da campanha e não verificadas em um checkout da Shopify.
 
-O botão **Acessar Shopify** levava primeiro a um [formulário em ogm-web.prostore.ai](https://ogm-web.prostore.ai/lp/flow-1), que solicitava nome, e-mail e telefone. A página de origem instruía clicar nesse botão antes de continuar. A observação terminou no formulário, sem enviar dados ou ativar um plano. A entrega do modelo, o acesso ao método e a eventual relação com a Circle permanecem sem confirmação.
+O botão **Acessar Shopify** levava primeiro a um [formulário em ogm-web.prostore.ai](https://ogm-web.prostore.ai/lp/flow-1), que solicitava nome, e-mail e telefone. A página de origem instruía clicar nesse botão antes de continuar. A observação terminou no formulário, sem enviar dados ou ativar um plano. Naquela visita, o teste parou antes da adesão. As etapas seguintes foram registradas posteriormente pelo participante e estão descritas abaixo.
 
 No funil, a promessa de uma loja pronta passa a ter uma condição operacional explícita: o visitante é orientado a ativar um plano de plataforma. O custo anunciado se refere à plataforma. A página inspecionada não esclarece se existe cobrança separada pelo modelo. Também permanece em aberto qual etapa levou o participante do Instagram ao WhatsApp.
 
