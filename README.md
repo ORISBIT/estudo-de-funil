@@ -6,15 +6,17 @@ Estudo de caso de uma oferta de dropshipping para o mercado japonês. A análise
 
 Queremos criar um curso próprio de comércio eletrônico para brasileiros no Japão e testar automações que ajudem o aluno a operar uma loja. O estudo acompanha a distância entre receber uma vitrine e conseguir atender um pedido.
 
-**28 de 37 aulas analisadas.** Esse número mede a revisão do estudo. As automações estão em planejamento.
+**37 de 37 aulas analisadas.** Esse número mede a revisão do estudo. As automações estão em planejamento.
 
-1. [Do estudo ao curso próprio](docs/curso.md) reúne as evidências, as melhorias propostas e os exercícios das primeiras cinco seções.
+1. [Do estudo ao curso próprio](docs/curso.md) reúne as evidências, as melhorias propostas e os exercícios das seis seções.
 2. [Plano de automações](docs/automacoes.md) define entradas, regras, testes e condições para aplicar o aprendizado ao final do curso.
-3. [Oficina com 28 exercícios e casos de teste](docs/oficina.md) transforma as aulas revisadas em atividades para a nossa versão do curso.
+3. [Oficina com 37 exercícios e casos de teste](docs/oficina.md) transforma as aulas revisadas em atividades para a nossa versão do curso.
 
 Os textos públicos são autorais. Vídeos, transcrições, capturas, contatos e credenciais ficam fora do Git.
 
 4. [Página de vendas em japonês](docs/pagina-de-vendas.md) traz duas aberturas e um roteiro de revisão.
+
+5. [Oficina de anúncios](docs/anuncios.md) compara duas versões e liga CPA à margem.
 
 ## YouTube · Dropshipping no Japão?
 

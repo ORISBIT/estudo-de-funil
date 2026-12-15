@@ -1,6 +1,6 @@
 # Da promessa de uma loja pronta ao primeiro pedido
 
-[Abrir os 28 roteiros de exercício e critérios de teste](oficina.md)
+[Abrir os 37 roteiros de exercício e critérios de teste](oficina.md)
 
 O objetivo do nosso curso é que o aluno consiga demonstrar o que sua loja entrega, quanto custa atender uma venda e como resolver uma devolução. A proposta é acompanhar um único produto ao longo do curso, com exercícios próprios, em português e com exemplos de compra em japonês.
 
@@ -20,18 +20,13 @@ Os números identificam as aulas estudadas. Cada exercício aponta para uma [aut
 | 18–19 | A integração com SourcinBox importa variantes. A planilha introduz uma reserva para despesas. | Cotar uma variante com envio ao Japão e calcular o limite de aquisição. A4 | Justificar testar, renegociar ou descartar o produto. |
 | 20–24 | A redação passa por análise, tradução e montagem. Uma afirmação pode perder a fonte. | [Revisar uma página em japonês](pagina-de-vendas.md). A2, A3 e A5 | Apontar a origem de cada promessa e separar hipóteses de depoimentos. |
 | 25–28 | Atenção, demonstração e chamada para ação. | [Criar duas aberturas em japonês](criativos.md). A6 | Isolar a abertura e conferir a origem das mídias. |
+| 29–37 | A configuração e a aprovação da conta têm estados distintos. Métricas ligam o anúncio à compra. | [Simular uma campanha](anuncios.md). A5 | Justificar a decisão com pedidos, custos, margem e tamanho da amostra. |
 
 ## Caso prático que atravessa o curso
 
 No teste do participante, a variante verde do ventilador portátil custava ¥5.890. O carrinho continha outro item e somava ¥10.780. A diferença não mede frete. Partes da navegação e do checkout apareciam em inglês. Faltou informar um destino para verificar entrega. O pagamento e o repasse continuam sem teste.
 
 Na nossa aula, o aluno começa com um carrinho vazio. Ele acompanha o mesmo SKU desde a cotação até o resumo do pedido, compara o idioma em cada etapa e registra qualquer divergência. O primeiro teste termina antes do pagamento. O aluno pode concluir o exercício encontrando uma falha e explicando como corrigi-la.
-
-## Próximos módulos propostos
-
-| Estudo pendente | Entrega planejada para o curso próprio | Critério |
-|---|---|---|
-| 29–37 · Anúncios | Relatório de campanha simulada | Justificar a decisão com pedidos, custos e margem. |
 
 ## Como manter o projeto
 

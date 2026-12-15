@@ -235,3 +235,61 @@ Os casos abaixo são simulados. Os resultados esperados servem como critérios p
 **Exercício autoral.** Use referências para planejar enquadramentos. Grave demonstrações próprias e registre a origem de cada mídia. Entregue uma prévia ou ficha com as decisões registradas.
 
 **T28 · Clipe sem autorização registrada fica fora da prévia.**
+
+## 6 · Anúncios
+
+[Roteiro e dados da campanha simulada](anuncios.md)
+
+### 29 · Introdução ao Facebook Ads
+
+**Exercício autoral.** Escolha pedidos como resultado final e descreva quais sinais intermediários ajudam a diagnosticar perdas.
+
+**Teste 29 · A5.** Impressões sem pedidos não contam como vendas.
+
+### 30 · O que vamos precisar
+
+**Exercício autoral.** Faça um inventário dos ativos e registre o responsável pela conta e pelo teste dos eventos.
+
+**Teste 30 · A5.** Pixel cadastrado sem evento de teste fica pendente.
+
+### 31 · Criando e configurando BM
+
+**Exercício autoral.** Desenhe as etapas de acesso à conta, aprovação, vínculo com a loja e verificação de eventos.
+
+**Teste 31 · A5.** Conta sem autorização de anúncio fica bloqueada para lançamento.
+
+### 32 · Configurando colunas
+
+**Exercício autoral.** Crie um relatório fixo com gasto, conversões e denominadores, mais moeda e período.
+
+**Teste 32 · A5.** Linha sem moeda deve pedir correção antes da comparação.
+
+### 33 · Nomenclaturas
+
+**Exercício autoral.** Calcule CTR, CPC, CPM e CPA com a mesma amostra e justifique cada denominador.
+
+**Teste 33 · A5.** Gasto positivo sem pedido deixa o CPA indefinido.
+
+### 34 · Primeira campanha de teste CBO e ABO
+
+**Exercício autoral.** Simule a distribuição por campanha e por conjunto com a mesma verba total e verifique se as versões receberam exposição comparável.
+
+**Teste 34 · A5.** Se uma versão recebe quase toda a entrega, marcar a comparação como inconclusiva.
+
+### 35 · Campanha de criativo dinâmico
+
+**Exercício autoral.** Monte uma matriz de três mídias e três títulos com destino único e compare o que se consegue atribuir a cada versão.
+
+**Teste 35 · A5.** Criativo sem página de destino válida fica pendente.
+
+### 36 · Funil de vendas
+
+**Exercício autoral.** Compare cliques, visitas, carrinhos e pedidos e proponha um teste para o estágio com a maior queda.
+
+**Teste 36 · A5.** Cliques sem visitas registradas pedem verificação de carregamento e medição.
+
+### 37 · Análise de métricas
+
+**Exercício autoral.** Escreva uma decisão justificada pelo CPA, pela margem e pela quantidade de pedidos observados.
+
+**Teste 37 · A5.** Dois pedidos abaixo da meta permitem continuar investigando, sem recomendação automática de escala.
